@@ -12,6 +12,9 @@ retrieveall workflow "workflowid,name,primaryentity,category,statecode,component
 4- Copy Solutions Component from one solution to another
 -con ConnectionName --copysolutioncomponents FromSolutionUniqueName ToSolutionUniqueName 
 
+5- Copy Workflow from one enviroment to another.
+-con FromConnectionName -con2 ToConnectionName --copyprocess "3c31d5ae-dc36-4bb4-b027-4ed35f9b3061" AllWorkFlowsBusinessRules
+
 
 
 
