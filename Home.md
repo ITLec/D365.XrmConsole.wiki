@@ -4,7 +4,10 @@ Welcome to the D365.XrmConsole wiki!
 retrieveall systemform  "formid,name,objecttypecode" "formxml=%itlec_/js/f1_workorder.js%" 
 
 2- To Retrieve All Workflows/business rules which are associated with entity:
-retrieveall workflow "workflowid,name,primaryentity,category,statecode,componentstate,type,ismanaged" "xaml!=%f1_%&primaryentity=account"
+
+-con ConnectionName --retrieveall workflow "workflowid,name,primaryentity,category,statecode,type,ismanaged" "xaml!=%f1_%&primaryentity=account"--saveexcel
+
+
 
 3- Copy solution from one organization to another:-
 -con FromConnectionName --esr custombusinessrule FileName #-con ToConnectionName --isr FileName 
