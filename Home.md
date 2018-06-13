@@ -2,3 +2,16 @@ Welcome to the D365.XrmConsole wiki!
 
 1- To know all the forms which are using specific javascript library?
 retrieveall systemform  "formid,name,objecttypecode" "formxml=%itlec_/js/f1_workorder.js%" 
+
+2- To Retrieve All Workflows/business rules which are associated with entity:
+retrieveall workflow "workflowid,name,primaryentity,category,statecode,ismanaged" "xaml!=%f1_%&primaryentity=account"
+
+3- Copy solution from one organization to another:-
+-con FromConnectionName --esr custombusinessrule FileName #-con ToConnectionName --isr FileName 
+
+4- Copy Solutions Component from one solution to another
+-con ConnectionName --copysolutioncomponents FromSolutionUniqueName ToSolutionUniqueName 
+
+
+
+
