@@ -18,6 +18,9 @@ retrieveall systemform  "formid,name,objecttypecode" "formxml=%itlec_/js/f1_work
 5- Copy Workflow from one enviroment to another.
 -con FromConnectionName -con2 ToConnectionName --copyprocess "3c31d5ae-dc36-4bb4-b027-4ed35f9b3061" AllWorkFlowsBusinessRules
 
+6- Get all Field Mappins, which are existed in ENV1 and not existed in ENV2
+-con ENV1 -con2 ENV2 --comparemappingfield "_" --saveexcel
+
 
 
 
