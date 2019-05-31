@@ -21,6 +21,9 @@ retrieveall systemform  "formid,name,objecttypecode" "formxml=%itlec_/js/f1_work
 6- Get all Field Mappins, which are existed in ENV1 and not existed in ENV2
 -con ENV1 -con2 ENV2 --comparemappingfield "_" --saveexcel
 
+7- Execute Action
+-con ENV --executeaction actionName "param1Name=er(EN/GUID),param2Name=Str,param3Name=date(Date),param4Name=int(5),param5Name=dec(1.1)"
+
 
 
 
