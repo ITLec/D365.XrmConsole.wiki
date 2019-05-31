@@ -24,6 +24,14 @@ retrieveall systemform  "formid,name,objecttypecode" "formxml=%itlec_/js/f1_work
 7- Execute Action
 -con ENV --executeaction actionName "param1Name=er(EN/GUID),param2Name=Str,param3Name=date(Date),param4Name=int(5),param5Name=dec(1.1)"
 
+8- Get Next Business Date
+-con ENV -getnextbusinessdate "calendarGuid" DateFormate(yyyymmdd) NumberOfDays
+Example:-
+-getnextbusinessdate "237bdf3a-f576-e911-a2c4-005056895d72" 20190530 4
+
+9- Retrieve Workflow Info and Parameters in case action
+--workflowinfo WorkflowGuid
+
 
 
 
