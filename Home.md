@@ -35,6 +35,8 @@ Example:-
 10- Text to Image
 -texttoimage  generatedImagePath, text, textColor, backgroundColor, fontSize, padding, fontName
 
+11- Set CRM Logo to Text Image command
+-texttoimage "C:\DeleteME\image6.png" "ITXrm Dev" "bf0000" "fffcf7" 35 10 Arial -themeimage "C:\DeleteME\image6.png" DeleteMe
 
 
 
