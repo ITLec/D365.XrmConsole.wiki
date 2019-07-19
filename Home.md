@@ -32,6 +32,9 @@ Example:-
 9- Retrieve Workflow Info and Parameters in case action
 --workflowinfo WorkflowGuid
 
+10- Text to Image
+-texttoimage  generatedImagePath, text, textColor, backgroundColor, fontSize, padding, fontName
+
 
 
 
