@@ -42,3 +42,12 @@ Example:-
 
 -con itlecdev -con2 itlecdev --compareattributemetadata itlec_asset itlec_assetupdaterequest itlec
 
+13- Retrive audit history by entity name & action number (Delete=3)
+
+-nl con conName -nl audithistory dxc_contract 3
+
+14- Restore Delete Entity By Audit ID
+-nl con conName -nl restoreauditentity "99717528-66c2-e911-a2d9-005056891db5" 
+
+15- Search inside all the deleted entities
+-nl con itlecConnection -nl retrievealldeletedentity itlec_contract "itlec_name=Contract"
