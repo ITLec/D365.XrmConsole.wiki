@@ -51,3 +51,15 @@ Example:-
 
 15- Search inside all the deleted entities
 -nl con itlecConnection -nl retrievealldeletedentity itlec_contract "itlec_name=Contract"
+
+16- Kill Process in Remote Server
+-nl con itlecConnection -nl pstool pskill "{itlecdevcrmcmdcon}" devenv
+
+17- Query Services in Remote Server
+pstool psservice "{itlecdevcrmcmdcon}" "query crm"
+
+18- Start/ Stop service (start/stop)
+pstool psservice "{itlecdevcrmcmdcon}" "start MSCRMAsyncService"
+
+19- Run cmd for remote server
+pstool psexec "{itlecdevcrmcmdcon}" "cmd.exe \k msg * Please close KWS"
