@@ -63,3 +63,6 @@ pstool psservice "{itlecdevcrmcmdcon}" "start MSCRMAsyncService"
 
 19- Run cmd for remote server
 pstool psexec "{itlecdevcrmcmdcon}" "cmd.exe \k msg * Please close KWS"
+
+20- Copy data from one field to another, in the below example we will replace firstname & lastname with each other:-
+-nl con itlecCon -nl con2 itlecCon -nl copydatafromonefieldtoanotherfield "contact" contact "4dc45ff4-d42d-e911-a2c0-005056895d72"  "4dc45ff4-d42d-e911-a2c0-005056895d72" "lastname=>firstname,firstname=>lastname"
