@@ -72,3 +72,5 @@ pstool psexec "{itlecdevcrmcmdcon}" "cmd.exe \k msg * Please close KWS"
 
 22- Extract Solution to files:-
 solutionpackagerextract "C:\SolutionFilePath.zip" "C:\ExtractionFolder"
+23- Register Assembly (IsolationMode 1= none, 2 = sandbox):-
+registerassembly "C:\PluginFilePath.dll" SolutionName IsolationMode(2)
