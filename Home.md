@@ -69,3 +69,6 @@ pstool psexec "{itlecdevcrmcmdcon}" "cmd.exe \k msg * Please close KWS"
 
 21- Download SDK Tools:-
 -nl downloadsdktools "C:\\downloadPath"
+
+22- Extract Solution to files:-
+solutionpackagerextract "C:\SolutionFilePath.zip" "C:\ExtractionFolder"
